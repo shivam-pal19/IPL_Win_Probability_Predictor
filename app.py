@@ -39,7 +39,7 @@ col3,col4,col5 = st.columns(3)
 with col3:
     score = st.number_input('Score', min_value= 0, step= 1)
 with col4:
-    overs = st.number_input('Overs Completed')
+    overs = st.number_input('Overs Completed', min_value = 0.1, step - 0.1)
 with col5:
     wickets = st.number_input('Wickets out',min_value= 0 , max_value= 10, step = 1)
 
